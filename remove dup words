@@ -1,0 +1,18 @@
+import java.util.*;
+
+public class RemoveDuplicateWords {
+    public static void main(String[] args) {
+
+        String sentence = "java python java c cpp python";
+
+        String[] words = sentence.split(" ");
+
+        LinkedHashSet<String> set = new LinkedHashSet<>();
+
+        for (String word : words) {
+            set.add(word);
+        }
+
+        System.out.println(String.join(" ", set));
+    }
+}
