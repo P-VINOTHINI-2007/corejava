@@ -1,0 +1,20 @@
+public class MissingNumberXOR {
+    public static void main(String[] args) {
+
+        int[] arr = {1, 2, 3, 5, 6};
+
+        int n = arr.length + 1;
+
+        int xor = 0;
+
+        for (int i = 1; i <= n; i++) {
+            xor ^= i;
+        }
+
+        for (int num : arr) {
+            xor ^= num;
+        }
+
+        System.out.println("Missing Number: " + xor);
+    }
+}
